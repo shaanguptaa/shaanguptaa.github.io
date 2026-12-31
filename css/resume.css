@@ -61,7 +61,7 @@
 
 .resume-mobile-placeholder {
     position: absolute;
-    right: 2em;
+    left: 2em;
     bottom: max(3em, env(safe-area-inset-bottom));
     z-index: -10;
     border-radius: 50%;
@@ -83,7 +83,7 @@
     /* position: relative; */
     display: flex;
     flex-direction: column;
-    align-items: flex-end;
+    align-items: flex-start;
 }
 
 /* Main floating button */

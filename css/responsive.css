@@ -117,7 +117,7 @@
     /* display: block !important; */
     flex-wrap: wrap !important;
     align-content: start;
-    gap: 3.5em !important;
+    gap: 3em !important;
     overflow-y: scroll;
 
     .contact-card {
